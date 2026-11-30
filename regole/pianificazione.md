@@ -77,3 +77,8 @@ Indicazioni di Insights (dati del mercato: il teaser montato come trailer lo sco
 forte del video con la scritta, entro 3 s la voce di Manuel o di una persona che apre la domanda, 30-45 s, chiusura sulla domanda.
 Poi il ponte il giorno del lungo e i reel collegati: per ora 4, da portare a 5 o più se il materiale regge (si decide con i dati
 del nuovo arthunkal, mar 24/11).
+
+Nota da Insights e Pianificazione, 30/11 (Manuel): NIENTE DATE FISSE. I lunghi escono quando sono pronti e quando Manuel decide; le date in
+`piano/calendario.md` sono solo un ordine. I promemoria "collega lungo" e i controlli 48 ore / 7 giorni si programmano solo quando
+Manuel dice che un lungo è uscito (disattivati quelli del tè e del coir che avevano date fisse). Ordine attuale: reel di arthunkal,
+poi lungo del tè con trailer e ponte, i suoi reel, poi coir.
