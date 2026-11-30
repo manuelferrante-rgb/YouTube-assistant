@@ -538,3 +538,6 @@ Nota da Insights e Pianificazione, 30/11 (Manuel: niente tempi rigidi): ARTHUNKA
 ancora. Si alternano con quelli del tè: lun 30/11 tè 26-29 kg, mar 1/12 arthunkal 13 km, gio 3/12 tè 2-3 foglie, ven 4/12 arthunkal
 tutti insieme, lun 7/12 tè chai, mar 8/12 arthunkal cibo gratis, gio 10/12 tè 3.000 rupie, ven 11/12 arthunkal pellegrina (corretta da
 Montaggio il 19/11). Gli extra (canna, cocco, tre mari) slittano dopo il 11/12. Testi in `copioni/arthunkal_pacchetto.md` (sezione USCITA).
+AGGIORNAMENTO 30/11 (Manuel, sostituisce la nota sopra): un reel AL GIORNO da oggi, alternando arthunkal e tè: lun 30/11 arthunkal 13 km,
+mar 1/12 tè 26-29 kg, mer 2/12 arthunkal tutti insieme, gio 3/12 tè 2-3 foglie, ven 4/12 arthunkal cibo gratis, sab 5/12 tè chai,
+dom 6/12 arthunkal pellegrina, lun 7/12 tè 3.000 rupie. Poi si parte con il lungo nuovo (coir): proposta gio 10/12 sera, da confermare.
