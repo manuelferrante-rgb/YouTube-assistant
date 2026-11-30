@@ -545,3 +545,6 @@ CORREZIONE 30/11 (dallo screenshot degli Short di Manuel): il tè NON è ancora 
 già trailer e ponte di arthunkal e il vecchio teaser "13 km a piedi, di notte, recitando il rosario" (pubblico): il reel nuovo "13 km" è
 un doppione e non esce. Piano: lun 30/11 arthunkal tutti insieme, mar 1/12 cibo gratis, mer 2/12 pellegrina. Poi il LUNGO DEL TÈ
 (proposta dom 6/12, con trailer e ponte spazio Munnar), i suoi 4 reel uno al giorno dopo, poi coir. Sostituisce l'aggiornamento sopra.
+Nota 30/11 (Manuel): i 4 reel di arthunkal escono con titolo semplice e SENZA descrizione (prova): 30/11 "Cristiani e musulmani,
+insieme 🇮🇳", 1/12 "Cibo gratis per chi cammina 🇮🇳", 2/12 "«Lì succedono tanti miracoli» 🇮🇳", 3/12 "Camminano da mezzanotte 🇮🇳".
+Da confrontare con gli Short con descrizione (trailer, ponte).
