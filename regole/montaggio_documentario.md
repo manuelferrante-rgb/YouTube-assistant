@@ -352,3 +352,12 @@ Nota Montaggio, 19/11 (Manuel, dopo arthunkal rifatto e fortkochi v3): vale per 
 3. La scritta finale sta IN ALTO (`tools/scritta_finale.py --top`): il centro resta libero per gli elementi della schermata
    finale di YouTube. Ultimi 15 s senza volti e senza scritte al centro.
 4. Ogni lungo nuovo usa la sigla con la frase della missione (`sigla_d(..., missione=True)`), mai più la sigla vecchia in coda.
+
+Nota Montaggio, 30/11 (Manuel): `tools/audio_check.py` TARATO. Prima segnalava come "fondo" anche la musica sotto la voce
+(arthunkal: 35 finestre su 46). Ora misura il fondo solo nelle pause vere tra le parole (livello a 20 ms) e lo divide in:
+RUMORE (fondo largo e piatto: vento, traffico, folla, soffio), RONZIO (pettine fermo di righe a 50/60 Hz) e BASSI (sotto
+70 Hz), che contano; "(musica)" (picchi di note nelle pause) e "(senza voce)" (suono vero o musica da soli, con `--plan`),
+che non contano. Uso prima di ogni consegna: `PLAN=plan.json python3 projects/<video>/build.py <pezzo>` e poi
+`python3 tools/audio_check.py <video> --plan plan.json` (`-v` per le misure). Tarato su prove con voce vera + rumore rosa,
+traffico, vento e la musica di Montaggio: arthunkal 0 su 46; fortkochi v4 3 su 75 (le suore alla porta, 1:50 e 3:30-3:40:
+eco della stanza o respiri tra le frasi, da ascoltare).
