@@ -50,3 +50,19 @@ Nota da Pianificazione, 27/10: Manuel ha deciso di NON usare immagini IA (Cloudf
 Nota 9/11 (Manuel, fatto da Insights): tolti dall'ambiente "Default" (l'unico, lo usano tutte le chat) FREESOUND_API_KEY e gli
 host freesound.org e cdn.freesound.org. Le chiavi AWS NON sono tra le variabili dell'ambiente: le mette la piattaforma
 (servono al sistema, non a noi), quindi non si toccano. Restano GDRIVE_RCLONE_TOKEN e PIXABAY_API_KEY.
+
+## Revisione di fine Kerala (30/11, git log dal 9/11)
+| Strumento | Stato al 30/11 | Note |
+|---|---|---|
+| Google Drive + rclone | In uso, indispensabile | consegne di arthunkal rifatto, fortkochi v3-v4, sottotitoli; registrazioni per Insights |
+| GitHub (repo) | In uso, indispensabile | 3 chat dal 18/11, tutto passa da qui |
+| ffmpeg, Python, parakeet | In uso, indispensabile | `transcribe_segments.py` per revisioni e sottotitoli (arthunkal rifatto fatto da Insights) |
+| Strumenti nuovi di Montaggio | In uso | `sigla.py` (sigla con la missione), `scritta_finale.py`, `apply_banners.py`, `space_zoom.py`, `face_blur.py` |
+| `audio_check.py` | Da tarare | sul lungo di arthunkal segnala "FONDO" in 35 finestre su 46 perché conta la musica sotto la voce: così non distingue più un rumore vero |
+| Pixabay | Poco usato | nessun uso nuovo dal 9/11 (solo te e comunismo, prima): gratis, si tiene |
+| yt-dlp | In uso da Insights | competitor |
+| Freesound | Tolto il 9/11 | verificato: la chiave non c'è più nell'ambiente |
+| Chiavi AWS | Della piattaforma | ci sono ancora, le mette il sistema: non si toccano |
+| Connettori Google Drive e Docs | Disponibili | non usati: rclone basta |
+
+Prossima revisione: prima della partenza per il Vietnam (inizio febbraio), con la domanda "cosa serve in un paese nuovo".
