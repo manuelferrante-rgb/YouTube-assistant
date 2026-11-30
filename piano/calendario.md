@@ -533,3 +533,8 @@ Nota da Montaggio, 19/11: FORTKOCHI v4 (6:14) su Drive al posto della v3, IN APP
 educatrice a 4 frasi, scale una volta, ultimi 15 s senza volti). Capitoli e banner in `projects/fortkochi/capitoli.md`.
 ARTHUNKAL: lungo, trailer e ponte escono così (Manuel 19/11); reel pellegrina (13.9 s, apre su "lì succedono tanti miracoli"),
 13 km (notte ferma) e cibo gratis (volontari che servono) sostituiti su Drive in montati/arthunkal.
+
+Nota da Insights e Pianificazione, 30/11 (Manuel: niente tempi rigidi): ARTHUNKAL usciti lungo, trailer e ponte (19/11); i 4 reel non
+ancora. Si alternano con quelli del tè: lun 30/11 tè 26-29 kg, mar 1/12 arthunkal 13 km, gio 3/12 tè 2-3 foglie, ven 4/12 arthunkal
+tutti insieme, lun 7/12 tè chai, mar 8/12 arthunkal cibo gratis, gio 10/12 tè 3.000 rupie, ven 11/12 arthunkal pellegrina (corretta da
+Montaggio il 19/11). Gli extra (canna, cocco, tre mari) slittano dopo il 11/12. Testi in `copioni/arthunkal_pacchetto.md` (sezione USCITA).
