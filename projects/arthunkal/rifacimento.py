@@ -44,6 +44,8 @@ def M23(k):
 def C(k):
     """Clip del girato per numero (le 4 cifre nel nome DJI_..._0236_D.MP4)."""
     m = glob.glob(f"{R}/DJI_*_{k}_D.MP4")
+    if not m and __name__ != "__main__":             # importato da un altro progetto (trailer del tè): girato di arthunkal assente
+        return f"{R}/MANCA_{k}.MP4"
     assert len(m) == 1, (k, m)
     return m[0]
 
@@ -292,7 +294,7 @@ class Edit:
                 lo, hi = max(sa, a), min(sb, b)
                 if hi - lo > 0.15:
                     self.tl.subs.append((t0 + (lo - a) / speed, t0 + (hi - a) / speed, txt))
-            if self.vertical and words:
+            if (self.vertical or getattr(self, "collect_words", False)) and words:
                 for w, wt in words_of(src):
                     if a - 0.08 <= wt < b - 0.05:
                         self.words_.append((w, t0 + (max(wt, a) + 0.06 - a) / speed))
@@ -348,6 +350,8 @@ class Edit:
                 f"2,0,1,{S(2)},{S(5)},{8 if v else 2},{S(60)},{S(60)},{S(330 if v else 150)},1\n"
                 f"Style: Luogo,Anton,{S(190 if v else 200)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,"
                 f"4,0,1,{S(3)},{S(6)},5,0,0,0,1\n"
+                f"Style: Alto,Anton,{S(150 if v else 128)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,"
+                f"2,0,1,{S(3)},{S(6)},8,{S(60)},{S(60)},{S(330 if v else 70)},1\n"
                 f"Style: Fatto,Anton,{S(100)},&H004B8AB6,&H004B8AB6,&H00FFFFFF,&H00000000,0,0,0,0,100,100,"
                 f"2,0,3,{S(18)},0,8,{S(60)},{S(60)},{S(300)},1\n\n"
                 "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
