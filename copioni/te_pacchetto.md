@@ -167,3 +167,71 @@ PONTE: "spazio Munnar", testi già pronti (sezione Reel EXTRA sopra), esce dopo 
 4 REEL: V1 (3.000 rupie), V3 (26-29 kg), V2 (2-3 foglie), V4 chai, con titoli e prima scritta come nella tabella Copy 17/11 in
 piano/calendario.md. Nelle didascalie di V1-V4 il rimando diventa "Video completo sul canale YouTube Voci Vere, link in bio."
 (già così in V2-V4; il V1 era un teaser: togliere "Domenica il video completo" e mettere la riga standard).
+
+## USCITA DEL TÈ (Copy 9/12; lungo v10 6:29.0 su Drive montati/te). Descrizione con l'ordine del 16/11 e i link fissi del 19/11.
+Oggi: lungo + ponte "spazio Munnar". Trailer nel formato nuovo in arrivo da Montaggio (testi quando c'è). Traccia inglese non registrata: non si carica.
+Titolo: AFFITTATE PER 3.000 RUPIE L'ANNO: le colline del tè in India 🇮🇳 / EN: LEASED FOR 3,000 RUPEES A YEAR: India's tea hills 🇮🇳
+Miniature: Test e confronto 1_T1_sadish (principale), 2_T5_filari, 3_T3_profilo (_it). Sottotitoli: sottotitoli/VociVere_te_long.it.srt e .en.srt.
+
+### Descrizione IT
+Munnar, Kerala, India del Sud: oltre 1.500 metri di colline coperte di tè. Nel 1877 vengono affittate a un britannico per 3.000 rupie l'anno.
+Con Sadish, che è di qui, entriamo nelle piantagioni dove il tè si raccoglie ancora a mano: due, tre foglie per volta, 26-29 chili al giorno a persona. Poi la storia di queste colline, di chi sono oggi, e un chai in città dal chai master. Un viaggio in India lontano dalle cartoline.
+
+Capitoli
+0:00 Le colline del tè
+0:24 Munnar, a 1.500 metri
+0:49 Con Sadish tra i filari
+3:33 Di chi sono queste colline
+5:47 Il chai di Munnar
+6:14 Da dove arriva il tè
+
+I video di questo viaggio
+13 km a piedi, di notte, con i pellegrini di Arthunkal: [link arthunkal]
+Il mercato del pesce sulla spiaggia, in Kerala: https://youtu.be/LW4zO_0oSgQ
+
+Sostieni Voci Vere: https://www.paypal.me/manuelangeloferrante
+Coaching online con me: https://manuelferrante.it/
+
+Voci Vere racconta le persone e i luoghi lontani dalle cartoline, dando voce a chi ne ha più bisogno.
+#india #kerala #viaggio #VociVere #tè
+
+### Descrizione EN
+Munnar, Kerala, South India: over 1,500 metres of hills covered in tea. In 1877 they were leased to a Briton for 3,000 rupees a year.
+With Sadish, who is from here, we walk into the plantations where tea is still picked by hand: two or three leaves at a time, 26 to 29 kilos a day per person. Then the story of these hills, who owns them today, and a chai in town from the chai master. A journey through India far from the postcards.
+
+Chapters
+0:00 The tea hills
+0:24 Munnar, 1,500 metres up
+0:49 Among the rows with Sadish
+3:33 Who owns these hills
+5:47 Munnar chai
+6:14 Where our tea comes from
+
+Videos from this trip
+13 km on foot, at night, with the pilgrims of Arthunkal: [Arthunkal link]
+The fish market on the beach, in Kerala: https://youtu.be/LW4zO_0oSgQ
+
+Support Voci Vere: https://www.paypal.me/manuelangeloferrante
+Online coaching with me: https://manuelferrante.it/
+
+Voci Vere tells the stories of people and places far from the postcards, giving a voice to those who need it most.
+#india #kerala #travel #VociVere #tea
+
+### Commento fissato (lungo)
+Sai da dove arriva il tè che bevi?
+Altri video dal Kerala:
+13 km a piedi, di notte, con i pellegrini 👉 [link arthunkal]
+Un pesce da 50 chili all'asta sulla spiaggia 👉 https://youtu.be/LW4zO_0oSgQ
+
+### Ponte "spazio Munnar" (oggi, subito dopo il lungo, lungo collegato)
+Titolo Short / prima riga IG: A oltre 1.500 metri, dove nasce il tè che beviamo 🇮🇳
+Didascalia IG:
+A oltre 1.500 metri, dove nasce il tè che beviamo 🇮🇳
+Munnar, Kerala. Colline di tè fino all'orizzonte, raccolto ancora a mano.
+
+Sai da dove viene il tè che bevi?
+
+Il video completo è uscito oggi sul canale YouTube Voci Vere, link in bio.
+#india #kerala #viaggio #VociVere #tè
+Descrizione Short YT: Munnar, Kerala. Colline di tè fino all'orizzonte, raccolto ancora a mano. Sai da dove viene il tè che bevi? Il video completo è uscito oggi: è nel link sopra il titolo. #india #kerala #viaggio #VociVere #tè
+Commento fissato YT: Di chi sono oggi queste colline, affittate nel 1877 per 3.000 rupie l'anno? È nel video completo, link sopra il titolo.
