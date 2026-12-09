@@ -73,3 +73,7 @@ Video lunghi ultimi 28 giorni: mercato 307, arthunkal 15, "Voci Vere primo video
 Nota 19/11 (Manuel): prima di pubblicare il rifacimento, il vecchio arthunkal è tutto tolto. YouTube: vecchio lungo e lo Short della statua
 (16/11) PRIVATI; il teaser del 14/11 (1.200 visualizzazioni) resta PUBBLICO, da collegare al lungo nuovo. Instagram: i due vecchi reel ARCHIVIATI. Da qui i dati di arthunkal sono solo quelli
 del rifacimento (uscito 19/11 sera); i numeri del vecchio restano sopra come riferimento.
+
+Nota 9/12 (Manuel, a voce, prima degli insights): arthunkal rifatto ANDATO MALE sul lungo (circa 50 visualizzazioni anche dopo giorni);
+gli Short invece bene (circa 1.200). Tutto pubblicato su YouTube: lungo, trailer, ponte, 4 reel collegati. Instagram quasi nulla.
+Gli insights dettagliati li manda dopo.

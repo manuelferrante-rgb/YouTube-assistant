@@ -200,3 +200,10 @@ dati, correzioni sui successivi. Il promemoria del 22/11 è stato aggiornato per
 reel ponte il giorno stesso, poi 4 verticali, extra quando ci sono; focus YouTube, Instagram senza piano. I promemoria "Collega
 lungo" (te 29/11, coir 20/12, riassunto 10/1, NGO 24/1, bilancio 7/2) sono stati spostati qui con lo schema nuovo. Stato
 precedente di Pianificazione: `piano/STATO_pianificazione.md`.
+
+## Da ricordare (Manuel, 9/12)
+- INSTAGRAM IN MANO A CLAUDE, PIÙ AVANTI: Manuel vuole affidare Instagram a Claude con le API (leggere gli insights e pubblicare i reel),
+  come ha già fatto con un altro profilo che dovrebbe essere collegato a questa pagina. Ora il focus resta YouTube. Riprenderlo quando
+  Manuel lo chiede (servono l'app Meta, il token e gli host delle API nell'ambiente).
+- Gli ultimi lunghi (tè, coir, NGO) sono i più belli: valutare di farli un po' più lunghi se serve, e un video completo del viaggio
+  dentro il riassunto (già previsto: riassunto del viaggio + bilancio introspettivo).

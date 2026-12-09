@@ -548,3 +548,6 @@ un doppione e non esce. Piano: lun 30/11 arthunkal tutti insieme, mar 1/12 cibo 
 Nota 30/11 (Manuel): i 4 reel di arthunkal escono con titolo semplice e SENZA descrizione (prova): 30/11 "Cristiani e musulmani,
 insieme 🇮🇳", 1/12 "Cibo gratis per chi cammina 🇮🇳", 2/12 "«Lì succedono tanti miracoli» 🇮🇳", 3/12 "Camminano da mezzanotte 🇮🇳".
 Da confrontare con gli Short con descrizione (trailer, ponte).
+Nota 9/12 (Manuel): arthunkal chiuso (lungo, trailer, ponte e 4 reel usciti, collegati). TÈ ESCE OGGI 9/12 pomeriggio: lungo + V1 teaser
+"3.000 rupie" al posto del trailer (il trailer nel formato nuovo non è stato fatto) + ponte "spazio Munnar" (anche su IG). Poi V3 giornata,
+V2 raccolta, V4 chai programmati nei giorni dopo. Poi coir.
