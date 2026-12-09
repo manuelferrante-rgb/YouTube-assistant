@@ -237,7 +237,7 @@ Descrizione Short YT: Munnar, Kerala. Colline di tè fino all'orizzonte, raccolt
 Commento fissato YT: Di chi sono oggi queste colline, affittate nel 1877 per 3.000 rupie l'anno? È nel video completo, link sopra il titolo.
 
 ### MINIATURE v4 (Manuel 9/12, sostituiscono T1/T5/T3; le vecchie in Drive montati/te/miniatura/vecchie/)
-Scritta "IL TÈ CHE BEVI OGNI GIORNO" + sottotitolo oro "E DI CHI SONO QUESTE COLLINE?"; Sadish che guarda in camera tra i filari,
-le foglie appena raccolte, Manuel che si vede un po'. Generatore copioni/te_miniature/v4.py, file in copioni/te_miniature/v4/.
-Test e confronto (solo italiano): 1_sadish_colline_it (principale, Sadish con le foglie in mano), 2_sadish_raccolta_it.
-Inglese (solo come miniatura della lingua inglese, non nel test): 1_sadish_colline_en "THE TEA YOU DRINK EVERY DAY / AND WHO OWNS THESE HILLS?".
+Scelta finale di Manuel: solo Sadish (senza Manuel), scritta IN ALTO grande e centrata "IL TÈ CHE BEVI OGNI GIORNO" + sottotitolo oro
+"LA STORIA, DA DOVE VIENE". Generatore copioni/te_miniature/v4.py, file in copioni/te_miniature/v4/.
+Test e confronto (solo italiano): 1_sadish_vicino_it (principale, Sadish vicino che guarda in camera, colline dietro), 2_sadish_raccolta_it
+(Sadish con le mani tra le foglie). Inglese (miniatura della lingua inglese): 1_sadish_vicino_en "THE TEA YOU DRINK EVERY DAY / ITS STORY, WHERE IT COMES FROM".
