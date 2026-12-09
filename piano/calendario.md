@@ -551,3 +551,6 @@ Da confrontare con gli Short con descrizione (trailer, ponte).
 Nota 9/12 (Manuel): arthunkal chiuso (lungo, trailer, ponte e 4 reel usciti, collegati). TÈ ESCE OGGI 9/12 pomeriggio: lungo + V1 teaser
 "3.000 rupie" al posto del trailer (il trailer nel formato nuovo non è stato fatto) + ponte "spazio Munnar" (anche su IG). Poi V3 giornata,
 V2 raccolta, V4 chai programmati nei giorni dopo. Poi coir.
+Nota 9/12 (Manuel): il TÈ aspetta il TRAILER NEL FORMATO NUOVO (un video a sé che racconta tutto il lungo, senza sigla), chiesto a
+Montaggio subito; il V1 "3.000 rupie" torna un reel normale. Ponte del tè = spazio Munnar (crea curiosità, una sola domanda).
+Dopo il tè, lo stesso trailer per coir, fortkochi e i lunghi successivi. Regola in `regole/pianificazione.md` (nota 21/11).
