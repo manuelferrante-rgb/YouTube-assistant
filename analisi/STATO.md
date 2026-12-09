@@ -207,3 +207,12 @@ precedente di Pianificazione: `piano/STATO_pianificazione.md`.
   Manuel lo chiede (servono l'app Meta, il token e gli host delle API nell'ambiente).
 - Gli ultimi lunghi (tè, coir, NGO) sono i più belli: valutare di farli un po' più lunghi se serve, e un video completo del viaggio
   dentro il riassunto (già previsto: riassunto del viaggio + bilancio introspettivo).
+
+## Tè uscito il 9/12 (da ricordare per gli insights dell'11/12)
+- Lungo con titolo "AFFITTATE PER 3.000 RUPIE L'ANNO: le colline del tè in India" e miniature v4 di Copy (solo Sadish, scritta in alto
+  "IL TÈ CHE BEVI OGNI GIORNO / LA STORIA, DA DOVE VIENE"; test: 1_sadish_vicino_it principale, 2_sadish_raccolta_it). Miniatura
+  inglese 1_sadish_vicino_en. Titolo e miniatura dicono due cose diverse: il numero nel titolo, la curiosità quotidiana nella miniatura.
+- Trailer nel formato nuovo (27 s, verticale + orizzontale) e ponte "spazio Munnar", tutti e due collegati al lungo su YT e IG.
+- Descrizioni degli Short minime (prova di Manuel): trailer "video completo fuori"; ponte "da dove viene il tè di tutti i giorni".
+- Da misurare: CTR della miniatura nuova contro il 2,5% di arthunkal; Short correlati da trailer e ponte; spinta esterna del trailer
+  orizzontale; se gli Short del tè fanno anche loro il lotto fisso di circa 1.200.
