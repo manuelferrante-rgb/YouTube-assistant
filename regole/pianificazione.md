@@ -82,3 +82,6 @@ Nota da Insights e Pianificazione, 30/11 (Manuel): NIENTE DATE FISSE. I lunghi e
 `piano/calendario.md` sono solo un ordine. I promemoria "collega lungo" e i controlli 48 ore / 7 giorni si programmano solo quando
 Manuel dice che un lungo è uscito (disattivati quelli del tè e del coir che avevano date fisse). Ordine attuale: reel di arthunkal,
 poi lungo del tè con trailer e ponte, i suoi reel, poi coir.
+AGGIORNAMENTO 9/12 (Manuel) al trailer nuovo: 20-30 s al massimo, molto animato, stesso stile del trailer di arthunkal (immagini forti,
+musica, scritte grandi), momenti da tutto il lungo. Chiusura: la sigla in versione corta (logo + "Questo è Voci Vere") e la scritta
+"Video completo sul canale". Montaggio manda prima in chat, carica e sostituisce su Drive solo dopo l'ok di Manuel.
