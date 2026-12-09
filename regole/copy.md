@@ -179,3 +179,6 @@ Link fissi della descrizione dei lunghi (Manuel, 19/11), dopo "I video di questo
 IT: "Sostieni Voci Vere: https://www.paypal.me/manuelangeloferrante" e "Coaching online con me: https://manuelferrante.it/"
 EN: "Support Voci Vere: https://www.paypal.me/manuelangeloferrante" e "Online coaching with me: https://manuelferrante.it/"
 Amazon affiliati: non ancora, si fanno con calma (Manuel 19/11); finché non ci sono, niente riga Amazon né frase sugli affiliati.
+
+Miniature (Manuel, 9/12): il "Test e confronto" di YouTube si fa solo con le miniature italiane. Da ora si fanno 3 miniature SOLO in
+italiano, niente versioni _en (non servono). Il titolo e la descrizione inglesi restano (traduzioni YouTube).
