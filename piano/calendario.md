@@ -554,3 +554,7 @@ V2 raccolta, V4 chai programmati nei giorni dopo. Poi coir.
 Nota 9/12 (Manuel): il TÈ aspetta il TRAILER NEL FORMATO NUOVO (un video a sé che racconta tutto il lungo, senza sigla), chiesto a
 Montaggio subito; il V1 "3.000 rupie" torna un reel normale. Ponte del tè = spazio Munnar (crea curiosità, una sola domanda).
 Dopo il tè, lo stesso trailer per coir, fortkochi e i lunghi successivi. Regola in `regole/pianificazione.md` (nota 21/11).
+
+Nota da Montaggio, 9/12 (Manuel, approvato): TÈ, trailer nel formato nuovo su Drive in `montati/te`:
+`VociVere_te_trailer_verticale.mp4` (Short/Reel) e `VociVere_te_trailer_orizzontale.mp4` (da condividere), 27 s. Il vecchio teaser
+`VociVere_te_v1_teaser_1080x1920.mp4` è spostato in `montati/te/vecchie`. Codice `projects/te/trailer.py` (modello per coir e fortkochi).
