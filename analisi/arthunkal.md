@@ -77,3 +77,29 @@ del rifacimento (uscito 19/11 sera); i numeri del vecchio restano sopra come rif
 Nota 9/12 (Manuel, a voce, prima degli insights): arthunkal rifatto ANDATO MALE sul lungo (circa 50 visualizzazioni anche dopo giorni);
 gli Short invece bene (circa 1.200). Tutto pubblicato su YouTube: lungo, trailer, ponte, 4 reel collegati. Instagram quasi nulla.
 Gli insights dettagliati li manda dopo.
+
+## Arthunkal rifatto: insights al 9/12 (registrazioni di Manuel, Drive "Insights Voci Vere/2", 9/12)
+LUNGO (uscito 19/11 18:23): 53 visualizzazioni ma solo 11 spettatori unici; 240 impressioni in 20 giorni; CTR 2,5% (vecchio 1,4%,
+mercato 3,7%); durata media 0:59 (25%); 0 iscritti; 2 condivisioni, 3 like, 1 commento. Sorgenti: navigazione 84,9%, Short correlati
+7,5% (4 visualizzazioni), pagine del canale 3,8%, ricerca 1,9%. Test miniature chiuso il 3/12. Dispositivi: cellulare 52%, TV 28%.
+
+| Short (titolo semplice, senza descrizione) | Uscito | Visualizz. | Spettatori unici | Hanno continuato | Durata media | Iscritti | Tempo (ore) |
+|---|---|---|---|---|---|---|---|
+| Cristiani e musulmani, insieme | lun 30/11 21:05 | 1.200 | 442 | ~38% engaged | 0:11 (35%) | +1 | 1,9 |
+| Cibo gratis per chi cammina | mar 1/12 17:00 | 1.100 | 190 | 16,2% | 0:09 (39%) | +1 | 0,9 |
+| «Lì succedono tanti miracoli» | mer 2/12 14:00 | 1.200 | 299 | 26,3% | 0:19 (142%, si riguarda) | +1 | 3,0 |
+| Camminano da mezzanotte | gio 3/12 09:00 | 1.200 | 378 | 31,7% | 0:18 (64%) | 0 | 2,4 |
+Pubblico di tutti: Italia 92-96%, 55+ (65+ circa 60%), nuovi spettatori 83-88%, feed Shorts 97-99%.
+
+Cosa dice:
+1. Ogni Short prende un lotto fisso di circa 1.100-1.200 visualizzazioni e si ferma: nessuno è "partito". La differenza è nella qualità:
+   i migliori sono il fatto con Manuel in camera ("camminano da mezzanotte", 31,7%) e la frase vera di una persona ("miracoli", 26,3%,
+   riguardato in loop); il peggiore è il B-roll con la voce ("cibo gratis", 16,2%). Conferma la regola: persona o Manuel in camera + fatto.
+2. Orari: mattina (9:00) e primo pomeriggio (14:00) meglio di 17:00 e 21:00, ma è un solo giro e il contenuto pesa di più: segnale debole.
+3. Senza descrizione non cambia niente di visibile: la descrizione degli Short si può tenere corta.
+4. Gli Short NON portano al lungo (4 visualizzazioni da Short correlati su circa 4.700): terza conferma (mercato, arthunkal vecchio e nuovo).
+5. Il lungo non viene distribuito: 240 impressioni in 20 giorni. Il CTR è migliorato (2,5%), quindi titolo e miniatura nuovi aiutano,
+   ma YouTube non lo prova abbastanza. Con 11 spettatori unici, la durata media non è un dato affidabile.
+Cosa fare: (a) il traffico iniziale del lungo va portato da fuori (trailer orizzontale su WhatsApp, gruppi e contatti, il giorno stesso);
+(b) gli Short restano lo strumento per farsi conoscere: fatto + Manuel in camera o la frase forte di una persona, niente B-roll con voce;
+(c) valutare Short più lunghi e completi (60-90 s, una mini storia), come chiede anche Manuel, visto che il pubblico è lì.
