@@ -100,6 +100,6 @@ Cosa dice:
 4. Gli Short NON portano al lungo (4 visualizzazioni da Short correlati su circa 4.700): terza conferma (mercato, arthunkal vecchio e nuovo).
 5. Il lungo non viene distribuito: 240 impressioni in 20 giorni. Il CTR è migliorato (2,5%), quindi titolo e miniatura nuovi aiutano,
    ma YouTube non lo prova abbastanza. Con 11 spettatori unici, la durata media non è un dato affidabile.
-Cosa fare: (a) il traffico iniziale del lungo va portato da fuori (trailer orizzontale su WhatsApp, gruppi e contatti, il giorno stesso);
+Cosa fare: (a) niente spinta su WhatsApp (Manuel 10/12: solo canali ufficiali): conta che titolo, miniatura e Short siano forti;
 (b) gli Short restano lo strumento per farsi conoscere: fatto + Manuel in camera o la frase forte di una persona, niente B-roll con voce;
 (c) valutare Short più lunghi e completi (60-90 s, una mini storia), come chiede anche Manuel, visto che il pubblico è lì.

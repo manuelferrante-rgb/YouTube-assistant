@@ -558,3 +558,6 @@ Dopo il tè, lo stesso trailer per coir, fortkochi e i lunghi successivi. Regola
 Nota da Montaggio, 9/12 (Manuel, approvato): TÈ, trailer nel formato nuovo su Drive in `montati/te`:
 `VociVere_te_trailer_verticale.mp4` (Short/Reel) e `VociVere_te_trailer_orizzontale.mp4` (da condividere), 27 s. Il vecchio teaser
 `VociVere_te_v1_teaser_1080x1920.mp4` è spostato in `montati/te/vecchie`. Codice `projects/te/trailer.py` (modello per coir e fortkochi).
+Nota 10/12 (Manuel): tè uscito il 9/12 (lungo, trailer, ponte; su IG trailer orizzontale). Niente spinta su WhatsApp: solo canali
+ufficiali. Reel del tè, uno al giorno tra le 9:00 e le 14:00: gio 10/12 V3 giornata (26-29 kg), ven 11/12 V2 raccolta (2-3 foglie),
+sab 12/12 V4 chai, dom 13/12 V1 "3.000 rupie" (in montati/te/vecchie). Poi coir.
