@@ -18,3 +18,5 @@ Cosa dice:
    "AFFITTATE PER 3.000 RUPIE L'ANNO" (un fatto storico) e la miniatura "IL TÈ CHE BEVI OGNI GIORNO" (la curiosità quotidiana).
 Proposta a Manuel (10/12): allineare il titolo alla miniatura, con un numero: "DA DOVE VIENE IL TÈ CHE BEVI OGNI GIORNO: 26 chili al
 giorno raccolti a mano, in India 🇮🇳". Controllo a 48 ore l'11/12 sera.
+Nota 10/12 sera (Manuel): titolo del lungo CAMBIATO in "DA DOVE VIENE IL TÈ CHE BEVI OGNI GIORNO: 26 chili al giorno raccolti a mano,
+in India 🇮🇳" (allineato alla miniatura). Da misurare: CTR prima (1,3%) e dopo il cambio. Manca la versione inglese del titolo (Copy).

@@ -241,3 +241,7 @@ Scelta finale di Manuel: solo Sadish (senza Manuel), scritta IN ALTO grande e ce
 "LA STORIA, DA DOVE VIENE". Generatore copioni/te_miniature/v4.py, file in copioni/te_miniature/v4/.
 Test e confronto (solo italiano): 1_sadish_vicino_it (principale, Sadish vicino che guarda in camera, colline dietro), 2_sadish_raccolta_it
 (Sadish con le mani tra le foglie). Inglese (miniatura della lingua inglese): 1_sadish_vicino_en "THE TEA YOU DRINK EVERY DAY / ITS STORY, WHERE IT COMES FROM".
+
+Nota da Insights, 10/12 (Manuel): il titolo del lungo del tè è stato cambiato in "DA DOVE VIENE IL TÈ CHE BEVI OGNI GIORNO: 26 chili al
+giorno raccolti a mano, in India 🇮🇳" (CTR 1,3% a 24 ore, titolo e miniatura dicevano due cose diverse; `analisi/te.md`). Serve la
+traduzione inglese per la traccia del titolo su YouTube.
