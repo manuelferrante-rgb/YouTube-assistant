@@ -85,3 +85,7 @@ poi lungo del tè con trailer e ponte, i suoi reel, poi coir.
 AGGIORNAMENTO 9/12 (Manuel) al trailer nuovo: 20-30 s al massimo, molto animato, stesso stile del trailer di arthunkal (immagini forti,
 musica, scritte grandi), momenti da tutto il lungo. Chiusura: la sigla in versione corta (logo + "Questo è Voci Vere") e la scritta
 "Video completo sul canale". Montaggio manda prima in chat, carica e sostituisce su Drive solo dopo l'ok di Manuel.
+
+Nota da Insights e Pianificazione, 10/12 (Manuel): QUALITÀ, NON QUANTITÀ. Per ora niente versioni inglesi (titoli, descrizioni,
+sottotitoli, tracce audio): si fa bene la versione italiana. Meno uscite ma curate; ogni pezzo in più (extra, inglese, caroselli,
+stories) solo se non toglie cura al lungo e ai suoi Short.

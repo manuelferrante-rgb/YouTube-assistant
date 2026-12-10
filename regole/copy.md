@@ -182,3 +182,6 @@ Amazon affiliati: non ancora, si fanno con calma (Manuel 19/11); finché non ci 
 
 Miniature (Manuel, 9/12): il "Test e confronto" di YouTube si fa solo con le miniature italiane. Da ora si fanno 3 miniature SOLO in
 italiano, niente versioni _en (non servono). Il titolo e la descrizione inglesi restano (traduzioni YouTube).
+
+Nota da Insights, 10/12 (Manuel): per ora NIENTE INGLESE (titoli, descrizioni, sottotitoli, tracce audio). Qualità, non quantità:
+il tempo va sulla versione italiana del lungo e dei suoi Short.
