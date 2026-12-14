@@ -115,3 +115,6 @@ coir 19zCOBK_aJ6a4SFwGffbZvDKUr-IXR8UA, comorin 1z5BA2MoG69ExGT6ivPb9VAcbxV25VVm
 Modelli: volti in work/volti/model (YuNet, SFace da media.githubusercontent.com/media/opencv/opencv_zoo/...), scontorno
 work/models/u2net_human_seg.onnx (github.com/danielgatis/rembg/releases/download/v0.0.0/). Trascrizione: `tools/transcribe_segments.py`.
 Il lavoro di Montaggio sta sul branch claude/montaggio-prossimo (capitoli in projects/<video>/capitoli.md).
+
+## 14/12 (Manuel)
+Tracce audio inglesi di tè e coir in SECONDO PIANO: niente promemoria, si riprendono solo se le chiede Manuel. Priorità: lunghi fatti bene e reel collegati.

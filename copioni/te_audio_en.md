@@ -53,3 +53,5 @@ italiana di Manuel tolta nei tratti della tabella e al suo posto la registrazion
 Nei tratti in camera la voce italiana è mescolata all'ambiente: sotto l'inglese serve ambiente pulito preso dallo stesso posto.
 File: VociVere_te_long_audio_EN.m4a (AAC stereo) in Drive cartella del te, montati/te/. Manuel la carica in YouTube Studio,
 Lingue, Traccia audio, Inglese.
+
+Nota Copy, 14/12 (Manuel): tracce audio inglesi IN SECONDO PIANO (tè e coir non registrate). Si riprende solo se lo chiede Manuel.

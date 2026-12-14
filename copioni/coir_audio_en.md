@@ -97,3 +97,5 @@ numero: Montaggio li separa. La durata è il tempo che hai nel video.
 | 79 | 6:29.6-6:32.5 | 2.9 s | These women have carried it on for forty years. |
 | 80 | 6:32.6-6:34.8 | 2.2 s | Today, for a few minutes, the voice was theirs. |
 | 99 | 6:35.9-6:41.9 | 6.0 s | The Voci Vere journey, giving a voice to those who need it most, goes on. Follow me for the next stories. (la stessa del te) |
+
+Nota Copy, 14/12 (Manuel): tracce audio inglesi IN SECONDO PIANO. Prima lunghi fatti bene e reel collegati; niente promemoria, si riprende solo se lo chiede Manuel.
